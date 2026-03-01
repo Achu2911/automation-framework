@@ -1,0 +1,22 @@
+2026-02-22 16:28:02,496 - test_sample - INFO - Opening Google page and checking title
+2026-02-22 16:28:02,523 - test_sample - INFO - Page title is: Google
+2026-02-22 16:28:06,319 - test_sample - INFO - Checking that title is not empty
+2026-02-22 16:28:06,340 - test_sample - INFO - Page title is: Google
+2026-02-22 16:29:56,388 - test_sample - INFO - Opening Google page and checking title
+2026-02-22 16:29:56,403 - test_sample - INFO - Page title is: Google
+2026-02-22 16:30:01,761 - test_sample - INFO - Checking that title is not empty
+2026-02-22 16:30:01,763 - test_sample - INFO - Page title is: Google
+2026-02-22 16:51:55,488 - test_sample - INFO - Opening Google page and checking title
+2026-02-22 16:51:55,499 - test_sample - INFO - Page title is: Yahoo | Mail, Weather, Search, Politics, News, Finance, Sports & Videos
+2026-02-22 16:52:00,721 - test_sample - INFO - Checking that title is not empty
+2026-02-22 16:52:00,725 - test_sample - INFO - Page title is: Yahoo | Mail, Weather, Search, Politics, News, Finance, Sports & Videos
+2026-02-22 16:59:39,630 - test_sample - INFO - Opening Google page and checking title
+2026-02-22 16:59:39,637 - test_sample - INFO - Page title is: Yahoo | Mail, Weather, Search, Politics, News, Finance, Sports & Videos
+2026-02-22 16:59:45,679 - test_sample - INFO - Checking that title is not empty
+2026-02-22 16:59:45,682 - test_sample - INFO - Page title is: Yahoo | Mail, Weather, Search, Politics, News, Finance, Sports & Videos
+2026-02-22 17:04:50,431 - test_sample - INFO - Opening Google page and checking title
+2026-02-22 17:04:50,989 - test_sample - INFO - Page title is: Google
+2026-02-22 17:04:55,666 - test_sample - INFO - Checking that title is not empty
+2026-02-22 17:11:14,704 - test_sample - INFO - Opening Google page and checking title
+2026-02-22 17:11:15,242 - test_sample - INFO - Page title is: Google
+2026-02-22 17:11:18,920 - test_sample - INFO - Checking that title is not empty
